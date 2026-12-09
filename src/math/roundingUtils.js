@@ -25,5 +25,5 @@ export function ceil(n) {
  */
 export function roundTo(n, decimals) {
   const factor = 10 ** decimals;
-  return Math.round(n * factor) / factor;
+  return Math.round((n + Number.EPSILON) * factor) / factor;
 }
