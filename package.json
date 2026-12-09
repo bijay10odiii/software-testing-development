@@ -1,0 +1,27 @@
+{
+  "name": "software-testing-development",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha",
+    "coverage": "c8 --all --include=src --reporter=text --reporter=lcov mocha"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bijay10odiii/software-testing-development.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/bijay10odiii/software-testing-development/issues"
+  },
+  "homepage": "https://github.com/bijay10odiii/software-testing-development#readme",
+  "devDependencies": {
+    "c8": "^12.0.0",
+    "chai": "^6.3.0",
+    "mocha": "^12.0.3"
+  }
+}
