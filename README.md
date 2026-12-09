@@ -1,0 +1,1 @@
+[![Coverage Status](https://coveralls.io/repos/github/bijay10odiii/software-testing-development/badge.svg?branch=main)](https://coveralls.io/github/bijay10odiii/software-testing-development?branch=main)
